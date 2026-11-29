@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T12:48:14+09:00",
+  "generatedAt": "2026-11-29T11:55:49+09:00",
   "windowDays": 3,
   "items": [
     {
@@ -10,13 +10,6 @@
       ],
       "articles": [
         {
-          "date": "2026-11-25",
-          "title": "[2026-11-25] KB국민은행 ‘K-방산’ 협력사에 2200억 대출 지원 - 국토경제",
-          "publisher": "국토경제",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55VmxkUFo2YzBtNG15bVpseVhfSzBXX1MzMWk4QkN3cjV2a1NVUU03bF9PcUQ2cDh0T2ZpbTBoN3FGRlF6d1p4Nkp4TnQzMVU1N3lKMUpiczdJNlZ6QU5Hbk5CNEFXWVl2TEhB0gFuQVVfeXFMUE5qYlFyVC1mb2FRRmRPWmdNVHRVT1BERWVuVnBwVXVPa01oNWZhMHE0d042Uk9aMUdjNENEbW92TzdudkhIUENBMzBDRUJnRjZIenRSY01lNXlNZWZVTnFpckxSRzR6ZmY5bV9nYlE?oc=5",
-          "matchMode": "대주명+PF키워드"
-        },
-        {
           "date": "2026-11-26",
           "title": "[2026-11-26] KB금융 \"어려울수록 금융사 역할 더 중요\"…중금리대출, 은행·카드만으로 올해 계획 3분의 2 수준 - 녹색경제신문",
           "publisher": "녹색경제신문",
@@ -24,11 +17,18 @@
           "matchMode": "대주명+PF키워드"
         },
         {
-          "date": "2026-11-25",
-          "title": "[2026-11-25] [금융 소식] 현대캐피탈 중고차 납입금 낮추고...KB국민은행, 퇴직연금 수수료 인하·청년 라이더 대출 外 - 데일리팝",
-          "publisher": "데일리팝",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tdmtsVFRlTkZ5OFVTZWRLY3FRdTAwRktrQ1FqZlZBVGFFeloxNnZYbFNZZjJ2djRKaE9tSmszM1ZhMFRqbTFNU05fMmhxTEoyMG5kcWdvRjJKb2p5WllzZzJ2YUNiVndT?oc=5",
+          "date": "2026-11-26",
+          "title": "[2026-11-26] KB금융, 부동산 담보 심사·금융사기 피해구제 AI 활용…디지털 혁신 가속 - 글로벌이코노믹",
+          "publisher": "글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUnFhNlpBVmRVUFJWRmZlTHdyQ2J1YlN6bndUWXhTQW5TSXU4TURNR3Noc2xlYlYtc0pEVS1fTnJicS1pWXRueTNIQWh4cXpBcXFiZDNiZnJUUlIxSkdlTEt6T1ItaWtsTlo3d0pULWxubEt2YkozVXlvNE5NTVpvSnB4SjM?oc=5",
           "matchMode": "대주명+PF키워드"
+        },
+        {
+          "date": "2026-11-29",
+          "title": "[2026-11-29] KB국민은행 인니, 현지 디지털 뱅킹 어워드 수상 - 더구루",
+          "publisher": "더구루",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhT1VKTjBjY1U1Q213NFhReTdEQ0taX1NHSmZQeEE1TF9Yb2x6VU5HelI2d1VRRDN5U0hRbVNvS1U1VmVZUDNFU08yRGVsbzNIMlJabmZWeTRIbWxaV2c?oc=5",
+          "matchMode": "대주명"
         }
       ]
     },
@@ -39,13 +39,6 @@
         "816"
       ],
       "articles": [
-        {
-          "date": "2026-11-28",
-          "title": "[2026-11-28] NH투자증권 THE100리포트 138호 발간 - FETV",
-          "publisher": "FETV",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YSEczcmtZM0hiUDFfLUxxYVlkanRWNkhxMllid09nVjBnalYzTHFWcTF1OE1XeG9KMGUxQWdLanBWNWFWUHcxcGpFemVXOEVKNnlsWFlXTmQ4bVc0TjNhVzhwNGU3cG5D?oc=5",
-          "matchMode": "대주명"
-        },
         {
           "date": "2026-11-27",
           "title": "[2026-11-27] NH투자증권, ETF로 하는 연금 자산배분 설명한 THE100리포트 발간 - 한국경제",
@@ -59,6 +52,13 @@
           "publisher": "더밸류뉴스",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lQVBlTGtxMVlJRUdYOHRocFZsMzVyODNsY001aGxoWFUxLTdOcVg4LXpwaVEyRjI0eGpueWczQ1NnUEN6bHA5aGUxekN6akF1c3ZCTQ?oc=5",
           "matchMode": "대주명"
+        },
+        {
+          "date": "2026-11-27",
+          "title": "[2026-11-27] NH투자증권, ‘THE100리포트’ 138호 발간…ETF 자산배분 전략 제시 - 인더스트리뉴스",
+          "publisher": "인더스트리뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lWk5zTW1SZ2JZQS1kSUlqbUh3UmdLblRkaTBWS2dqYjJ6eDVNTDRNMmVBQnh2b29sTGNiRmFXNXZSdzNRREdHZ28tamJpSUVJT3NXZDB0cTdHZTBJV3M0cFlnQjNidjJuZEZlSWNHdU4zdw?oc=5",
+          "matchMode": "대주명"
         }
       ]
     },
@@ -70,24 +70,24 @@
       ],
       "articles": [
         {
-          "date": "2026-11-26",
-          "title": "[2026-11-26] 이석태 우리금융저축은행 대표, 건전성·포용금융 존재감 확대…3년 임기·세대교체는 부담 [임종룡 2기 우리금융 인사] - 한국금융신문",
-          "publisher": "한국금융신문",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tUTljWnpoQzhRQ2h0NGFocG5kZnEwRWRDLXlpMlg5cjhFZ0ZHVkpTVnRMYlFaMTVMNXdCazFEeko2eFNMc2JrMFFCNTlzeEhCWU1ERWNSWFNNN2dYWlcwc3kzUXFyVEpEWGk5T1J5bEdmb0J1VjFsVmcxanI?oc=5",
-          "matchMode": "업권/시장"
-        },
-        {
-          "date": "2026-11-26",
-          "title": "[2026-11-26] 채수웅 신한저축은행 대표, 부실채권 정리로 건전성 개선…세대교체 기로 [진옥동 2기 신한금융 인사] - 한국금융신문",
-          "publisher": "한국금융신문",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ValdNWUQ1U3gzak5HckVjYnRIb0R3MHhIOWVFU0pjSjBaQ1FlQlZfM3pHUmNINzVCNWJIeTNBYk12aGZuQnVUek83NTE0UzYxNS01WndSbnJBUlA0cndPSllRQUxqR1NOU2xvQU90VG9Wcy1vZEhQOV9TM0I?oc=5",
-          "matchMode": "업권/시장"
-        },
-        {
           "date": "2026-11-27",
           "title": "[2026-11-27] [저축은행 뇌관] 푸른저축, 대출 절반 '요주의 이하'…추정손실 248%↑ - www.ebn.co.kr",
           "publisher": "www.ebn.co.kr",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85czdrWmdFMjhCTGh5SUg3VHc2UHRRS192cUdqZFBVSDBkR2xzOVpsSUlHMktNTU5rVUxvTVNBdHExZ0s4STAtX1BSXzZvTHpMd2psQ0lrdFBDeGt2cWItUWcxRDM0X25i?oc=5",
+          "matchMode": "업권/시장"
+        },
+        {
+          "date": "2026-11-26",
+          "title": "[2026-11-26] [진단_저축은행 ⑪유니온저축은행] 비용 감소로 흑자 유지... 배당정책과 PF 여신심사 적정성 주목 - 뉴스워커 인사이트",
+          "publisher": "뉴스워커 인사이트",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UMFlWYXlBckN2cGp1b2hud0pLMTdWX0pyZEJWRkpnQXgyYmZWYURkTGJIVzNVMGx6dG81MUZFc2phRU5ZQlZHbDhMYmREQUYzNFZYYjk1ZmJ2REhvN182SV9ISGVtczVoZm5ScUZRMEExOWd2?oc=5",
+          "matchMode": "업권/시장"
+        },
+        {
+          "date": "2026-11-27",
+          "title": "[2026-11-27] 김용석 하나캐피탈 대표, 해외 상업용 부동산 부실 정리로 수익성 회복…1년 연임 무게·세대 교체 가능성도 [함영주號 하나금융 인사] - 한국금융신문",
+          "publisher": "한국금융신문",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqOGpLcG84VTczQXoxaDlET3E2T2FHZnhuTUh5aG41eFk1M2xWZkJCZm9MN0tqN1pJMUEwU1hSZFhCcWpQNjI1QlVScGliSjBHMFR3UW9rdjd0aHVNUXJhdUpieWlzQTg0eW82azB0aEJxY1lwLUpuMmdHZHY?oc=5",
           "matchMode": "업권/시장"
         }
       ]
@@ -99,13 +99,6 @@
         "816"
       ],
       "articles": [
-        {
-          "date": "2026-11-28",
-          "title": "[2026-11-28] 대신증권 \"중국 화웨이까지 HBM 개발 속도전…한국 반도체 투톱에 드리운 그림자\" - 핀포인트뉴스",
-          "publisher": "핀포인트뉴스",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrbV9MNXBObElUZGtzWXF5WGotcFAtZXRndGtjcmE0cWtiTEpwMGp1TW5ycFNJZ2trVEJDVVItTEtlTjRmOWpLdUF1cjZWNFZ2MW5zbnFOUW1RTTh3Q0NFVlpvblItZ3huUGVLYXkzdUZuWWs?oc=5",
-          "matchMode": "대주명"
-        },
         {
           "date": "2026-11-27",
           "title": "[2026-11-27] 대신증권 \"코스피 언더슈팅\"…美 고용·젠슨황 청문회 주목 - 연합뉴스",
@@ -119,6 +112,13 @@
           "publisher": "뉴스핌",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ndmlkb1VSQ0hHT0JDQzJuYk90YkhJY2I5OS1Wa2NDbWlLTTB1eUlRZDZNT05EV2dBckZpWno2cDVERmNFcmJ6MGVuMGRjbS1XYXlnWG1XVnBZOHVJ?oc=5",
           "matchMode": "대주명"
+        },
+        {
+          "date": "2026-11-26",
+          "title": "[2026-11-26] [오늘의 증권] 하나증권·한국투자증권·대신증권·교보증권·KB증권·메리츠증권·NH투자증권 - 파이낸셜리뷰",
+          "publisher": "파이낸셜리뷰",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2Qmh4SGtNSVJhbzhjcEpCOF80NzljS3VwbTRnNXNnUEVlRzJWU1d3TXRuRHRSSVRuZTl0ZXRHT1pRNzNuTEVzM2VFYXJPcElnLTRVeHR0b1liekxDX01KVDJUR3QwTHBycDdxSXVBWGZtMUpZc2c?oc=5",
+          "matchMode": "대주명"
         }
       ]
     },
@@ -130,25 +130,25 @@
       ],
       "articles": [
         {
-          "date": "2026-11-25",
-          "title": "[2026-11-25] 메리츠화재, 보험 손익 개선…내년 실적 반등 주목 - 이코리아",
-          "publisher": "이코리아",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTSjNjTzNOVTU3SHhNUENfUzd4OFBZc2xLRERXS2xQNks3S2NZMHk0bEpQQmtreHJJM2Jja0NIYnpKVVN4SHl4TlVJWHhlTjNxSXBrcmlfYVdGWFhTazNDTEhxMkFVTUJMaE9pR3pkdw?oc=5",
-          "matchMode": "대주명"
-        },
-        {
-          "date": "2026-11-25",
-          "title": "[2026-11-25] DB손보 '풀고' 메리츠화재 '조이고'…간병보험 온도차 - PRESS9",
-          "publisher": "PRESS9",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05Y1dhQ3pwQ2V3UlE4UXNtWkpWWl9XeXRCbjFPbUhVYzhRSWJsMmJRQXFvNkpOdktsbEtHa2RDck5ZczVUTkJGQ3JRQW1tZVN6dWlXb0NLUHE0OGJGZnMtTDJ5cGxnQQ?oc=5",
-          "matchMode": "대주명"
-        },
-        {
           "date": "2026-11-27",
           "title": "[2026-11-27] 메리츠화재, 상반기 사상 최대 실적 - TradingView",
           "publisher": "TradingView",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aRlVsc1lnRWI4bW5BZXB6bDNlbUtLZThEMGlTcThrWFJsM3d0Mlc3cV9sblhWNFhtMFRTV0YxRnRxTUhmWEFnemVHRVRPNW82RktDWUYwemd6dmJIR2ZBZi1zS2xIWUtU?oc=5",
           "matchMode": "대주명"
+        },
+        {
+          "date": "2026-11-27",
+          "title": "[2026-11-27] 힐튼호텔 재개발, 3.7조 본PF 완료했다…6개월 앞당긴 '속도전' - 이데일리",
+          "publisher": "이데일리",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcjhJcXY5bEt2WEdQd1JYaWJqQmlSbXdvWTJvUEVDTE16SVlzUXpUaXhoMnJEVTlpM1poWG9pbEdzSUJiaHN5QzgzOF9XbXlJYWFJUi01MVJBZXdseHhOWllGTzlZcl9mSC1GVlZsN3dLS0FYd1NOdm85ZUUzcXpBVw?oc=5",
+          "matchMode": "업권/시장"
+        },
+        {
+          "date": "2026-11-27",
+          "title": "[2026-11-27] 보험사마저 덮친 中企 부실…대출 연체율 16년來 최고 - 아주경제",
+          "publisher": "아주경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nLUkwOHk1dUkydks1OV9FYTMtTmNtS0lQZUxiT1VFVy1hYWZ2VXBiZGpWd1Flb3hzNHlybTAyRE1iOXcwU2FoVFppV1RqcGcwVFA5RWtERTR1Z9IBWEFVX3lxTFA1OEUybmxnaDdmTnhIbmxuWmlmUkQ0R1pydjFDSWhXbW1fSEJnTWpQd3FVZjNzTWRZZVcwNEdUNjlNb2Q4WEtHazBnMUQ4alhXVVRLNGdrTzU?oc=5",
+          "matchMode": "업권/시장"
         }
       ]
     },
@@ -159,13 +159,6 @@
         "816"
       ],
       "articles": [
-        {
-          "date": "2026-11-26",
-          "title": "[2026-11-26] 비씨카드, 페이북서 디지털자산 지갑 기술 검증 완료 - 전자신문",
-          "publisher": "전자신문",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBWbWh5TnJsOG0xeEt1dXhrQktKSVVEaTdpNEJDMDN5WFAtb21xelFuLTFZdDU1OWw3VXNwWGwtbTd1RmltM0dqQ2JmaVdLUQ?oc=5",
-          "matchMode": "대주명"
-        },
         {
           "date": "2026-11-26",
           "title": "[2026-11-26] 비씨카드, 페이북에 스테이블코인 지갑 구축…QR 결제 검증 - 더팩트",
@@ -179,6 +172,13 @@
           "publisher": "중소기업신문",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85d1R0LTJaWW5LVTRzMzZaaVQydXRNTTdsS01hc2VNMEtUdm5Oei03Q2pLVkRfN3ptT0hJa2Q4TGdfcWpiWTJUNEpCdnlGUG9fY0owbUJELVNlMnhySEozek16MVk0cE43cXMtWnRR?oc=5",
           "matchMode": "대주명"
+        },
+        {
+          "date": "2026-11-29",
+          "title": "[2026-11-29] 정부 '은행권 부동산PF 한도규제' 내년 1월 시행, 금리인상 속 건설업계 자금조달 난맥상 - 비즈니스포스트",
+          "publisher": "비즈니스포스트",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QdnVUUF9XZENJV24xai1pZ2NaTzd6VVcyRlVRZjdab3V5dzM4S0JrRjVHeXRiYlBVbnFNY3B5U1ZERVlubVU4V25uYWFfVVZhd2FoYWdhSUNKZ3k1LTFzT3dpbFU1UE1GaG9LMXNVakVpcW8?oc=5",
+          "matchMode": "업권/시장"
         }
       ]
     },
@@ -190,25 +190,25 @@
       ],
       "articles": [
         {
-          "date": "2026-11-25",
-          "title": "[2026-11-25] 소노인터내셔널 트리니티항공 인수 1년 반 만에 '파업 전운', 서준혁 호텔·항공 연계 시너지 위해 해결 시급 - 비즈니스포스트",
-          "publisher": "비즈니스포스트",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uWTdnTGZ0dUhEaGFvUVljN0tOc3VLeDFlVzlJeThqSGJLZm5ZcEc5Sm9tRE1ySGx1azhBUy0tRGQtVnZ1QWJuOXhnNU1vRE9nM010dzlqWUtVOXFrNDV4eXZrQmJiNEdVZjFwdnFUZW85V3c?oc=5",
-          "matchMode": "대주명"
+          "date": "2026-11-27",
+          "title": "[2026-11-27] 힐튼호텔 재개발, 3.7조 본PF 완료했다…6개월 앞당긴 '속도전' - 이데일리",
+          "publisher": "이데일리",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcjhJcXY5bEt2WEdQd1JYaWJqQmlSbXdvWTJvUEVDTE16SVlzUXpUaXhoMnJEVTlpM1poWG9pbEdzSUJiaHN5QzgzOF9XbXlJYWFJUi01MVJBZXdseHhOWllGTzlZcl9mSC1GVlZsN3dLS0FYd1NOdm85ZUUzcXpBVw?oc=5",
+          "matchMode": "업권/시장"
         },
         {
           "date": "2026-11-26",
-          "title": "[2026-11-26] 소노인터내셔널, 비발디파크 정상에 '더블랙반' 오픈 - MTN 머니투데이방송",
-          "publisher": "MTN 머니투데이방송",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TbExlZE1zTjFLTlNiQmI3UGFDWVd1bHhPWkJ1eU8tOG5yX3pnem1JNi1VQzh2SDZ1TC03dzhwV2xtVEl4cWx4RFptckt3aC1KcHhuYmFfQUlJX01MQjg4?oc=5",
-          "matchMode": "대주명"
+          "title": "[2026-11-26] '옛 힐튼 부지' 이오타 원, 3조7천억 PF 조달…역대 최대 - 매일경제TV",
+          "publisher": "매일경제TV",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pRXFIYWVfamJoZ3lBZHd2aW03T1BLR2VJUkNFbVJlT0p6eXQxWC0tcFNQa1RaMjRzZUVXUkxrNFNjNUtxajJKcG9VUTN2Qi03czJRZFp2X3JONUVqUDVmZ3hZRnlVRUJW?oc=5",
+          "matchMode": "업권/시장"
         },
         {
-          "date": "2026-11-25",
-          "title": "[2026-11-25] 소노인터내셔널 비발디파크, 27일 스키장·스노위랜드 개장 - 더팩트",
-          "publisher": "더팩트",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mNzBQMWgwSHpOV0xKbzdoV2JlekFTbEo1NnNCUTRSMm8wTHB1NzQ4N3Zzd0IzWEM1TXZXcFpqWVFJVWYyc1FNY29INjZMcGg0TTNXRNIBVEFVX3lxTE9mNzBQMWgwSHpOV0xKbzdoV2JlekFTbEo1NnNCUTRSMm8wTHB1NzQ4N3Zzd0IzWEM1TXZXcFpqWVFJVWYyc1FNY29INjZMcGg0TTNXRA?oc=5",
-          "matchMode": "대주명"
+          "date": "2026-11-29",
+          "title": "[2026-11-29] 정부 '은행권 부동산PF 한도규제' 내년 1월 시행, 금리인상 속 건설업계 자금조달 난맥상 - 비즈니스포스트",
+          "publisher": "비즈니스포스트",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QdnVUUF9XZENJV24xai1pZ2NaTzd6VVcyRlVRZjdab3V5dzM4S0JrRjVHeXRiYlBVbnFNY3B5U1ZERVlubVU4V25uYWFfVVZhd2FoYWdhSUNKZ3k1LTFzT3dpbFU1UE1GaG9LMXNVakVpcW8?oc=5",
+          "matchMode": "업권/시장"
         }
       ]
     },
@@ -219,13 +219,6 @@
         "816"
       ],
       "articles": [
-        {
-          "date": "2026-11-25",
-          "title": "[2026-11-25] \"부동산PF 한파에도 코람코는 따뜻했다\"…신탁업계 '나 홀로 흑자' - 마켓인",
-          "publisher": "마켓인",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5abWpLMTVVbGhOcEFCRVZhZDdTc1laR3phbnJ1eGdON2NUR1MweUtMMUZ5R184Qy1XTGpNaFFWRlNDUGlpYlZJLUw2RWRmakVxeUQ5Tm5ZRzBIUjI0OTFJSDlNdWhVd0oycG5LNGZkWlp0QQ?oc=5",
-          "matchMode": "업권/시장"
-        },
         {
           "date": "2026-11-27",
           "title": "[2026-11-27] [단독] BNK투자증권 차기 대표에 PF·트레이딩 전문가 등 각축 - MTN 머니투데이방송",
@@ -239,6 +232,13 @@
           "publisher": "이데일리",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcjhJcXY5bEt2WEdQd1JYaWJqQmlSbXdvWTJvUEVDTE16SVlzUXpUaXhoMnJEVTlpM1poWG9pbEdzSUJiaHN5QzgzOF9XbXlJYWFJUi01MVJBZXdseHhOWllGTzlZcl9mSC1GVlZsN3dLS0FYd1NOdm85ZUUzcXpBVw?oc=5",
           "matchMode": "업권/시장"
+        },
+        {
+          "date": "2026-11-29",
+          "title": "[2026-11-29] 정부 '은행권 부동산PF 한도규제' 내년 1월 시행, 금리인상 속 건설업계 자금조달 난맥상 - 비즈니스포스트",
+          "publisher": "비즈니스포스트",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QdnVUUF9XZENJV24xai1pZ2NaTzd6VVcyRlVRZjdab3V5dzM4S0JrRjVHeXRiYlBVbnFNY3B5U1ZERVlubVU4V25uYWFfVVZhd2FoYWdhSUNKZ3k1LTFzT3dpbFU1UE1GaG9LMXNVakVpcW8?oc=5",
+          "matchMode": "업권/시장"
         }
       ]
     },
@@ -250,24 +250,24 @@
       ],
       "articles": [
         {
-          "date": "2026-11-26",
-          "title": "[2026-11-26] 채수웅 신한저축은행 대표, 부실채권 정리로 건전성 개선…세대교체 기로 [진옥동 2기 신한금융 인사] - 한국금융신문",
-          "publisher": "한국금융신문",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ValdNWUQ1U3gzak5HckVjYnRIb0R3MHhIOWVFU0pjSjBaQ1FlQlZfM3pHUmNINzVCNWJIeTNBYk12aGZuQnVUek83NTE0UzYxNS01WndSbnJBUlA0cndPSllRQUxqR1NOU2xvQU90VG9Wcy1vZEhQOV9TM0I?oc=5",
-          "matchMode": "대주명+PF키워드"
+          "date": "2026-11-27",
+          "title": "[2026-11-27] 신한금융플러스 감탄에셋, 광명 넘어 전국 영업조직으로 - 한국보험신문",
+          "publisher": "한국보험신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LcjNOZTlVRlpPZVFkVkNiR01vRFBQNzhJdFdVcWQxSE9tZm1DYVA4ak9tMElZWXFpbkl3aUNuNlQ0NHFYWHNVaVd5bDJqdzlOZjFnMHp2SVNKYVpGeHZDSTlHQXB2UXExc2R30gFvQVVfeXFMTVV4MDJSd183aVRQeENERW05b3NpZno5Y05iWEFTdFRZV0tPWV9hakhzNkhJYzNWcXlMNFQwMXp6eGZBOFA4amJnRzdaZ2V1dkZxRFVfby1UTFZDclUwWFVQOXU2eDJqcXN4TVpwMzln?oc=5",
+          "matchMode": "대주명"
         },
         {
           "date": "2026-11-27",
-          "title": "[2026-11-27] '역대 실적·글로벌 구축 이끈' 정상혁 신한은행장...신한금융 '안정적 성장' 선택하나 - 포인트경제",
-          "publisher": "포인트경제",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UNEpKelBFY3llamNjM0FqYkVubXVBTUR0NUdLMWZrT2planNaMGRIRDNXQnRqaVVST1JIQnAtY0kwVDRjalIzMFQ2TnkzVkZTblgxUHdIOHBGX182UWJqUkdHZ1hXX3lpcnc?oc=5",
+          "title": "[2026-11-27] [금융계 10월 동향] 신한금융, 미래 사업 경쟁력 강화···ESG 경영 실천 - 여성소비자신문",
+          "publisher": "여성소비자신문",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93dEdKM2M0UGFfZERnZ3JrV1duZGlVeFRGSjdJdVd1Y05TckpTRkpJVzY2b0o1UURTWDQ1bjgtU1V1Mi1OYlZXSzRIa2twb1ZDYVNjNDlxMWxEU1MzcEtocFplN3RkQQ?oc=5",
           "matchMode": "대주명"
         },
         {
           "date": "2026-11-26",
-          "title": "[2026-11-26] 박종복 은행연합회장 내정자, 신한금융 사외이사 중도 사임 - 연합인포맥스",
-          "publisher": "연합인포맥스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DcVJ0dWJNUkxrcERkQ2dnZjd2T2loZzk2SE9HZHVNZENqZF9laU9tZGJXX05BUVl6MS1nclJqMF9mSjBMalhCU1RMd3puY2RrUzliMVY3NnVwNk1fYXFHREF0QWNhRHdKeGxucFN1Z08?oc=5",
+          "title": "[2026-11-26] 은행연합회장 내정자 박종복, 신한금융지주 사외이사 자진 사임 - 비즈니스포스트",
+          "publisher": "비즈니스포스트",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05MDNFUmRpUndpMkhfVDNBR2pwT0Y5dkNfRC1oeDM2QlMxRlNmM0FTamp2NjhzQVhLbnZKNVNMdjgtR1hybkZaeFhQdkJoeWVpb2lYZ0hTaFc2U3NfUEVlZmh0SXVJMjZLWERUaWZFY0swSHc?oc=5",
           "matchMode": "대주명"
         }
       ]
@@ -281,23 +281,23 @@
       "articles": [
         {
           "date": "2026-11-26",
-          "title": "[2026-11-26] 채수웅 신한저축은행 대표, 부실채권 정리로 건전성 개선…세대교체 기로 [진옥동 2기 신한금융 인사] - 한국금융신문",
-          "publisher": "한국금융신문",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ValdNWUQ1U3gzak5HckVjYnRIb0R3MHhIOWVFU0pjSjBaQ1FlQlZfM3pHUmNINzVCNWJIeTNBYk12aGZuQnVUek83NTE0UzYxNS01WndSbnJBUlA0cndPSllRQUxqR1NOU2xvQU90VG9Wcy1vZEhQOV9TM0I?oc=5",
-          "matchMode": "대주명+PF키워드"
-        },
-        {
-          "date": "2026-11-26",
-          "title": "[2026-11-26] (단독)신한은행 ‘변종 꺾기’…대출 고객에 ‘땡겨요’ 음식 주문 요구 - 뉴스토마토",
-          "publisher": "뉴스토마토",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92c3R2d3FxdlU2c2xJQWF6bFJwLXZKX0pYVlp4RVhwSTU3b3ZFNUoydnE3UUJMVG40enNRV3E3eE03dnZ0Y0JXZW9FMHBFQm5yR0x3MndJSUxVVnQ1YkpDeg?oc=5",
-          "matchMode": "대주명+PF키워드"
-        },
-        {
-          "date": "2026-11-26",
           "title": "[2026-11-26] 신한은행, 청년창업기업에 2000억원 보증 대출 - 뉴스핌",
           "publisher": "뉴스핌",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JVXJqU1dZcHNsZjJXQ180RnJuSjBwaGJlSGc1cG1CYXRLQXFqWFNlQWZjZldFWEdIdGlFVFItVUJBbzJ4bk5sNTVlUkEzQzV1MFAydjEyZGdWTlo1?oc=5",
+          "matchMode": "대주명+PF키워드"
+        },
+        {
+          "date": "2026-11-26",
+          "title": "[2026-11-26] 신한은행, 기보·신보와 청년 창업기업에 ‘2000억 규모’ 협약보증 대출 지원 - 동아일보",
+          "publisher": "동아일보",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ac2JaWkxnenFXZE9nUVM0MUZyU05BODV4N01RTEFEcFAxVEVHVXY2dVViM1dURmxvRmJJYWtwY0Y2Q0poMUtXdFRRUjNiSU1lYjdFWm1RaUxpUWdDclF6ajNqb2pUM0RKNHY5Sl9qWEJ2NDg3RGfSAWZBVV95cUxQVDJmRjVHZ3lfeFY3YmQ4X0xmS1dSd2tXcGxyeDBOZ2lQSTQ4UVB6RHVuTmFKR2RQYzRXby1ra3RqS1NmVkxodEJhRUZYNDdjelI5d04wY2E1TGlzYUZleWRvUUZtc2c?oc=5",
+          "matchMode": "대주명+PF키워드"
+        },
+        {
+          "date": "2026-11-26",
+          "title": "[2026-11-26] 신한은행, 신보·기보와 청년창업자 대출지원…2000억원 규모 - www.dt.co.kr",
+          "publisher": "www.dt.co.kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBHTjFMd01DUXcwMFNfSzN6RDBsQVNDY2xaYjhPVFpwbzVsSmQ0U1E1VEpaYmotdml5eHJKSXdEdWoxNlc4S3lYSm5SOHROUQ?oc=5",
           "matchMode": "대주명+PF키워드"
         }
       ]
@@ -310,24 +310,24 @@
       ],
       "articles": [
         {
-          "date": "2026-11-26",
-          "title": "[2026-11-26] 채수웅 신한저축은행 대표, 부실채권 정리로 건전성 개선…세대교체 기로 [진옥동 2기 신한금융 인사] - 한국금융신문",
-          "publisher": "한국금융신문",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ValdNWUQ1U3gzak5HckVjYnRIb0R3MHhIOWVFU0pjSjBaQ1FlQlZfM3pHUmNINzVCNWJIeTNBYk12aGZuQnVUek83NTE0UzYxNS01WndSbnJBUlA0cndPSllRQUxqR1NOU2xvQU90VG9Wcy1vZEhQOV9TM0I?oc=5",
-          "matchMode": "대주명+PF키워드"
+          "date": "2026-11-27",
+          "title": "[2026-11-27] 신한금융플러스 감탄에셋, 광명 넘어 전국 영업조직으로 - 한국보험신문",
+          "publisher": "한국보험신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LcjNOZTlVRlpPZVFkVkNiR01vRFBQNzhJdFdVcWQxSE9tZm1DYVA4ak9tMElZWXFpbkl3aUNuNlQ0NHFYWHNVaVd5bDJqdzlOZjFnMHp2SVNKYVpGeHZDSTlHQXB2UXExc2R30gFvQVVfeXFMTVV4MDJSd183aVRQeENERW05b3NpZno5Y05iWEFTdFRZV0tPWV9hakhzNkhJYzNWcXlMNFQwMXp6eGZBOFA4amJnRzdaZ2V1dkZxRFVfby1UTFZDclUwWFVQOXU2eDJqcXN4TVpwMzln?oc=5",
+          "matchMode": "대주명"
         },
         {
-          "date": "2026-11-26",
-          "title": "[2026-11-26] 전필환 신한캐피탈 대표, 부실 정리·투자 기반 수익성 성과…'안정 vs 변화' 이사회 선택은 [진옥동 2기 신한금융 인사] - 한국금융신문",
-          "publisher": "한국금융신문",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Xa3JqcHJjcDZRSXBQYnJ0NUlTbmJqOTB0WFRMQXJyMFRFOW5MY2l4M0tuS25RRW5oV1NaaC1PS3d4Njgya0dQNjUxZ3VESTh3OFY3SHY0YXJEVXpjbUszdUpQNFFoRThaUk5WcThKc0xUb1o1dzZVeUxQSGM?oc=5",
+          "date": "2026-11-27",
+          "title": "[2026-11-27] [금융계 10월 동향] 신한금융, 미래 사업 경쟁력 강화···ESG 경영 실천 - 여성소비자신문",
+          "publisher": "여성소비자신문",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93dEdKM2M0UGFfZERnZ3JrV1duZGlVeFRGSjdJdVd1Y05TckpTRkpJVzY2b0o1UURTWDQ1bjgtU1V1Mi1OYlZXSzRIa2twb1ZDYVNjNDlxMWxEU1MzcEtocFplN3RkQQ?oc=5",
           "matchMode": "대주명"
         },
         {
           "date": "2026-11-26",
-          "title": "[2026-11-26] [진단_캐피탈업계 ⑩신한캐피탈] 부실자산 정리로 순이익 확대... 기초 수익성과 위험관리 역량 주목 - 뉴스워커 인사이트",
-          "publisher": "뉴스워커 인사이트",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9STGxpZUlCM2RWM1QtNXF6d055VFE5cmF0VEEyeGM3VnB6QXBNRVVsY0EwS3BlZUtSN2pkVkpyeEJGWTgtNG9vb29VdGZISnVGOW5vQVZGU2VPMGU0dGs5Zi01MWl2Nk9iazdVT1pDM29HZnpo?oc=5",
+          "title": "[2026-11-26] 은행연합회장 내정자 박종복, 신한금융지주 사외이사 자진 사임 - 비즈니스포스트",
+          "publisher": "비즈니스포스트",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05MDNFUmRpUndpMkhfVDNBR2pwT0Y5dkNfRC1oeDM2QlMxRlNmM0FTamp2NjhzQVhLbnZKNVNMdjgtR1hybkZaeFhQdkJoeWVpb2lYZ0hTaFc2U3NfUEVlZmh0SXVJMjZLWERUaWZFY0swSHc?oc=5",
           "matchMode": "대주명"
         }
       ]
@@ -341,10 +341,17 @@
       ],
       "articles": [
         {
-          "date": "2026-11-27",
-          "title": "[2026-11-27] “100만원부터 가입 가능”…신한투자증권, 연 5% 발행어음 출시 - 매일경제 마켓",
-          "publisher": "매일경제 마켓",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hb2hFclkxWElHcXJhc056Q2JiajJ6WXhjY1I2MUNJdk95enFPVFp5c2I5UnRfUzhjWE0zQVA1RG5OYWRzM2syRnpKYV85NjZRLXc?oc=5",
+          "date": "2026-11-29",
+          "title": "[2026-11-29] 신한투자증권, 연 5% 발행어음 특판 출시…100억원 한도 판매 - 더퍼블릭",
+          "publisher": "더퍼블릭",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aaENJUlhrT0ZTZ2REUlg0MERYZThPMHJlVktfdi1GaHhJa2FRRlpxVURJLWVGeUlYWG9TVnlXREY4RkwtUEUwdElXczhlU3h5NjJmT0Q2OUlvbUtITXhqRkpwR0MyX1puMElF0gFvQVVfeXFMT256c0dJT2J4X2JBQ1RSU0EtQUN3dDJJS1AySkZpMUVsMk5keENjSmhMRnlyZWZPOWI2clpkeWg1UHRoVTRUWlJKZmo0eVc3aDNaNERjN3Z0T1M4Z0xJbnllR1pZUkFwUzBqMVVRNDZz?oc=5",
+          "matchMode": "대주명"
+        },
+        {
+          "date": "2026-11-29",
+          "title": "[2026-11-29] 신한투자증권, 신한 슈퍼SOL 전용 세전 연 5.00% 발행어음 특판 출시 - 나눔경제뉴스",
+          "publisher": "나눔경제뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBYXlZa2pJcGFnMnhVZzZjUkptcmtQZ2hkMHRqOVh2Nm5HNDM3ODBWTFpwdHE5UmhjRG5PT1pSY2J1bWlUNXVCc0hodW5UWW5SdWV1SFdhRXQ4VElzMHkzQTRxdkhIdlhKMFFrZg?oc=5",
           "matchMode": "대주명"
         },
         {
@@ -352,13 +359,6 @@
           "title": "[2026-11-27] 신한투자증권, 연 5% 발행어음 특판 출시…100억원 규모 - 인더스트리뉴스",
           "publisher": "인더스트리뉴스",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jbXFVRzNDNlNyTU1ydGlJb3ZtaklxWUpwXzBmOGtfb3RrYmpxNnU1NXNKWEhadmhZSXRHc0h4ajlZMlE1MUs1V2lQZWRKekQzTGgycTM2VUF4MUVQUU1USm51cmdHNWNpTW9CemVJSDZRUQ?oc=5",
-          "matchMode": "대주명"
-        },
-        {
-          "date": "2026-11-27",
-          "title": "[2026-11-27] 신한투자증권, SOL LINK 고객에 연 5% 발행어음 특판 - 코리아리포트",
-          "publisher": "코리아리포트",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16UjhET0p0UkZXS0hnZ0VyQXUxV29JNGlLdkRBNVVlaG9ma2ZRVUVBMzJLTnItRTdzTWNuWG5vMWh5SzNEV1NEVTJpSHhfNC1WQl9lREl2NFBQU0RkMFZfRWlvR21fYXgtUzA1ejRXLVY?oc=5",
           "matchMode": "대주명"
         }
       ]
@@ -371,13 +371,6 @@
       ],
       "articles": [
         {
-          "date": "2026-11-25",
-          "title": "[2026-11-25] \"부동산PF 한파에도 코람코는 따뜻했다\"…신탁업계 '나 홀로 흑자' - 마켓인",
-          "publisher": "마켓인",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5abWpLMTVVbGhOcEFCRVZhZDdTc1laR3phbnJ1eGdON2NUR1MweUtMMUZ5R184Qy1XTGpNaFFWRlNDUGlpYlZJLUw2RWRmakVxeUQ5Tm5ZRzBIUjI0OTFJSDlNdWhVd0oycG5LNGZkWlp0QQ?oc=5",
-          "matchMode": "업권/시장"
-        },
-        {
           "date": "2026-11-27",
           "title": "[2026-11-27] [단독] BNK투자증권 차기 대표에 PF·트레이딩 전문가 등 각축 - MTN 머니투데이방송",
           "publisher": "MTN 머니투데이방송",
@@ -389,6 +382,13 @@
           "title": "[2026-11-27] 힐튼호텔 재개발, 3.7조 본PF 완료했다…6개월 앞당긴 '속도전' - 이데일리",
           "publisher": "이데일리",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcjhJcXY5bEt2WEdQd1JYaWJqQmlSbXdvWTJvUEVDTE16SVlzUXpUaXhoMnJEVTlpM1poWG9pbEdzSUJiaHN5QzgzOF9XbXlJYWFJUi01MVJBZXdseHhOWllGTzlZcl9mSC1GVlZsN3dLS0FYd1NOdm85ZUUzcXpBVw?oc=5",
+          "matchMode": "업권/시장"
+        },
+        {
+          "date": "2026-11-29",
+          "title": "[2026-11-29] 정부 '은행권 부동산PF 한도규제' 내년 1월 시행, 금리인상 속 건설업계 자금조달 난맥상 - 비즈니스포스트",
+          "publisher": "비즈니스포스트",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QdnVUUF9XZENJV24xai1pZ2NaTzd6VVcyRlVRZjdab3V5dzM4S0JrRjVHeXRiYlBVbnFNY3B5U1ZERVlubVU4V25uYWFfVVZhd2FoYWdhSUNKZ3k1LTFzT3dpbFU1UE1GaG9LMXNVakVpcW8?oc=5",
           "matchMode": "업권/시장"
         }
       ]
@@ -408,17 +408,17 @@
           "matchMode": "대주명"
         },
         {
-          "date": "2026-11-25",
-          "title": "[2026-11-25] 키움투자자산운용 전주사무소 개소…전북 금융생태계 역동성 더해 - 전자신문",
-          "publisher": "전자신문",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkODFuMFh5RzJIaVpwRUZydWEtcEdmd3R0TC1DVlR1eUtoQzRCek13WHhCazBpdUdzSkc2eGh5Tzk2QU1xVWpuTDJubU82Zw?oc=5",
+          "date": "2026-11-26",
+          "title": "[2026-11-26] 키움투자자산운용, 국민연금 기금운용본부 인근 전주사무소 개소 - 글로벌이코노믹",
+          "publisher": "글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVkFTSmRxNmVpWWllZlU2SGhFczl2T1YtcWlJUldtNkV5QWM5U0hNUzFFRXhTakRXQk1ybnV5M0w5MXY4eE5CVGxsNnhjRjNYZzNTT3RtamdqdlJJcVBKOGppOGVZS1VTbXZzTGZHb0lDN0N6THo3dERjZDYtRXBiTVF3TXd0QV9H?oc=5",
           "matchMode": "대주명"
         },
         {
-          "date": "2026-11-25",
-          "title": "[2026-11-25] 키움투자자산운용 전주사무소 개소…전북 금융중심지 기반 확대 - 세계일보",
-          "publisher": "세계일보",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xcDlWTEtZOGNOWEFWUGZhVHJKTDhreTk3ZlpKcmpVdExSWThJcnVaQjFycExqbUZBTVZIOUU1UFdUX3djUnJyUHNZa0ZfV2g3cjZuedIBVEFVX3lxTE9xcDlWTEtZOGNOWEFWUGZhVHJKTDhreTk3ZlpKcmpVdExSWThJcnVaQjFycExqbUZBTVZIOUU1UFdUX3djUnJyUHNZa0ZfV2g3cjZueQ?oc=5",
+          "date": "2026-11-26",
+          "title": "[2026-11-26] 키움투자자산운용, 전주사무소 개소해 국민연금과 접점 확대 - FETV",
+          "publisher": "FETV",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SYzlaMmpzSV90QXRFQ3dfcGpYS201NHctbVpKODZaWW1lNnFIMWZ6TW9vWEV0ZWQ0WTRtUW9lR2xiTUZZdXBILXk5aTBrT28yUHNpaWdqYjdlbTdBNlZDajUwbC11TW9F?oc=5",
           "matchMode": "대주명"
         }
       ]
@@ -430,13 +430,6 @@
         "816"
       ],
       "articles": [
-        {
-          "date": "2026-11-25",
-          "title": "[2026-11-25] \"부동산PF 한파에도 코람코는 따뜻했다\"…신탁업계 '나 홀로 흑자' - 마켓인",
-          "publisher": "마켓인",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5abWpLMTVVbGhOcEFCRVZhZDdTc1laR3phbnJ1eGdON2NUR1MweUtMMUZ5R184Qy1XTGpNaFFWRlNDUGlpYlZJLUw2RWRmakVxeUQ5Tm5ZRzBIUjI0OTFJSDlNdWhVd0oycG5LNGZkWlp0QQ?oc=5",
-          "matchMode": "업권/시장"
-        },
         {
           "date": "2026-11-27",
           "title": "[2026-11-27] [단독] BNK투자증권 차기 대표에 PF·트레이딩 전문가 등 각축 - MTN 머니투데이방송",
@@ -450,6 +443,13 @@
           "publisher": "이데일리",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcjhJcXY5bEt2WEdQd1JYaWJqQmlSbXdvWTJvUEVDTE16SVlzUXpUaXhoMnJEVTlpM1poWG9pbEdzSUJiaHN5QzgzOF9XbXlJYWFJUi01MVJBZXdseHhOWllGTzlZcl9mSC1GVlZsN3dLS0FYd1NOdm85ZUUzcXpBVw?oc=5",
           "matchMode": "업권/시장"
+        },
+        {
+          "date": "2026-11-29",
+          "title": "[2026-11-29] 정부 '은행권 부동산PF 한도규제' 내년 1월 시행, 금리인상 속 건설업계 자금조달 난맥상 - 비즈니스포스트",
+          "publisher": "비즈니스포스트",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QdnVUUF9XZENJV24xai1pZ2NaTzd6VVcyRlVRZjdab3V5dzM4S0JrRjVHeXRiYlBVbnFNY3B5U1ZERVlubVU4V25uYWFfVVZhd2FoYWdhSUNKZ3k1LTFzT3dpbFU1UE1GaG9LMXNVakVpcW8?oc=5",
+          "matchMode": "업권/시장"
         }
       ]
     },
@@ -461,24 +461,24 @@
       ],
       "articles": [
         {
-          "date": "2026-11-26",
-          "title": "[2026-11-26] 이석태 우리금융저축은행 대표, 건전성·포용금융 존재감 확대…3년 임기·세대교체는 부담 [임종룡 2기 우리금융 인사] - 한국금융신문",
-          "publisher": "한국금융신문",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tUTljWnpoQzhRQ2h0NGFocG5kZnEwRWRDLXlpMlg5cjhFZ0ZHVkpTVnRMYlFaMTVMNXdCazFEeko2eFNMc2JrMFFCNTlzeEhCWU1ERWNSWFNNN2dYWlcwc3kzUXFyVEpEWGk5T1J5bEdmb0J1VjFsVmcxanI?oc=5",
-          "matchMode": "업권/시장"
-        },
-        {
-          "date": "2026-11-26",
-          "title": "[2026-11-26] 채수웅 신한저축은행 대표, 부실채권 정리로 건전성 개선…세대교체 기로 [진옥동 2기 신한금융 인사] - 한국금융신문",
-          "publisher": "한국금융신문",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ValdNWUQ1U3gzak5HckVjYnRIb0R3MHhIOWVFU0pjSjBaQ1FlQlZfM3pHUmNINzVCNWJIeTNBYk12aGZuQnVUek83NTE0UzYxNS01WndSbnJBUlA0cndPSllRQUxqR1NOU2xvQU90VG9Wcy1vZEhQOV9TM0I?oc=5",
-          "matchMode": "업권/시장"
-        },
-        {
           "date": "2026-11-27",
           "title": "[2026-11-27] [저축은행 뇌관] 푸른저축, 대출 절반 '요주의 이하'…추정손실 248%↑ - www.ebn.co.kr",
           "publisher": "www.ebn.co.kr",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85czdrWmdFMjhCTGh5SUg3VHc2UHRRS192cUdqZFBVSDBkR2xzOVpsSUlHMktNTU5rVUxvTVNBdHExZ0s4STAtX1BSXzZvTHpMd2psQ0lrdFBDeGt2cWItUWcxRDM0X25i?oc=5",
+          "matchMode": "업권/시장"
+        },
+        {
+          "date": "2026-11-26",
+          "title": "[2026-11-26] [진단_저축은행 ⑪유니온저축은행] 비용 감소로 흑자 유지... 배당정책과 PF 여신심사 적정성 주목 - 뉴스워커 인사이트",
+          "publisher": "뉴스워커 인사이트",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UMFlWYXlBckN2cGp1b2hud0pLMTdWX0pyZEJWRkpnQXgyYmZWYURkTGJIVzNVMGx6dG81MUZFc2phRU5ZQlZHbDhMYmREQUYzNFZYYjk1ZmJ2REhvN182SV9ISGVtczVoZm5ScUZRMEExOWd2?oc=5",
+          "matchMode": "업권/시장"
+        },
+        {
+          "date": "2026-11-27",
+          "title": "[2026-11-27] 김용석 하나캐피탈 대표, 해외 상업용 부동산 부실 정리로 수익성 회복…1년 연임 무게·세대 교체 가능성도 [함영주號 하나금융 인사] - 한국금융신문",
+          "publisher": "한국금융신문",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqOGpLcG84VTczQXoxaDlET3E2T2FHZnhuTUh5aG41eFk1M2xWZkJCZm9MN0tqN1pJMUEwU1hSZFhCcWpQNjI1QlVScGliSjBHMFR3UW9rdjd0aHVNUXJhdUpieWlzQTg0eW82azB0aEJxY1lwLUpuMmdHZHY?oc=5",
           "matchMode": "업권/시장"
         }
       ]
@@ -491,24 +491,24 @@
       ],
       "articles": [
         {
-          "date": "2026-11-26",
-          "title": "[2026-11-26] 이석태 우리금융저축은행 대표, 건전성·포용금융 존재감 확대…3년 임기·세대교체는 부담 [임종룡 2기 우리금융 인사] - 한국금융신문",
-          "publisher": "한국금융신문",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tUTljWnpoQzhRQ2h0NGFocG5kZnEwRWRDLXlpMlg5cjhFZ0ZHVkpTVnRMYlFaMTVMNXdCazFEeko2eFNMc2JrMFFCNTlzeEhCWU1ERWNSWFNNN2dYWlcwc3kzUXFyVEpEWGk5T1J5bEdmb0J1VjFsVmcxanI?oc=5",
-          "matchMode": "업권/시장"
-        },
-        {
-          "date": "2026-11-26",
-          "title": "[2026-11-26] 채수웅 신한저축은행 대표, 부실채권 정리로 건전성 개선…세대교체 기로 [진옥동 2기 신한금융 인사] - 한국금융신문",
-          "publisher": "한국금융신문",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ValdNWUQ1U3gzak5HckVjYnRIb0R3MHhIOWVFU0pjSjBaQ1FlQlZfM3pHUmNINzVCNWJIeTNBYk12aGZuQnVUek83NTE0UzYxNS01WndSbnJBUlA0cndPSllRQUxqR1NOU2xvQU90VG9Wcy1vZEhQOV9TM0I?oc=5",
-          "matchMode": "업권/시장"
-        },
-        {
           "date": "2026-11-27",
           "title": "[2026-11-27] [저축은행 뇌관] 푸른저축, 대출 절반 '요주의 이하'…추정손실 248%↑ - www.ebn.co.kr",
           "publisher": "www.ebn.co.kr",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85czdrWmdFMjhCTGh5SUg3VHc2UHRRS192cUdqZFBVSDBkR2xzOVpsSUlHMktNTU5rVUxvTVNBdHExZ0s4STAtX1BSXzZvTHpMd2psQ0lrdFBDeGt2cWItUWcxRDM0X25i?oc=5",
+          "matchMode": "업권/시장"
+        },
+        {
+          "date": "2026-11-26",
+          "title": "[2026-11-26] [진단_저축은행 ⑪유니온저축은행] 비용 감소로 흑자 유지... 배당정책과 PF 여신심사 적정성 주목 - 뉴스워커 인사이트",
+          "publisher": "뉴스워커 인사이트",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UMFlWYXlBckN2cGp1b2hud0pLMTdWX0pyZEJWRkpnQXgyYmZWYURkTGJIVzNVMGx6dG81MUZFc2phRU5ZQlZHbDhMYmREQUYzNFZYYjk1ZmJ2REhvN182SV9ISGVtczVoZm5ScUZRMEExOWd2?oc=5",
+          "matchMode": "업권/시장"
+        },
+        {
+          "date": "2026-11-27",
+          "title": "[2026-11-27] 김용석 하나캐피탈 대표, 해외 상업용 부동산 부실 정리로 수익성 회복…1년 연임 무게·세대 교체 가능성도 [함영주號 하나금융 인사] - 한국금융신문",
+          "publisher": "한국금융신문",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqOGpLcG84VTczQXoxaDlET3E2T2FHZnhuTUh5aG41eFk1M2xWZkJCZm9MN0tqN1pJMUEwU1hSZFhCcWpQNjI1QlVScGliSjBHMFR3UW9rdjd0aHVNUXJhdUpieWlzQTg0eW82azB0aEJxY1lwLUpuMmdHZHY?oc=5",
           "matchMode": "업권/시장"
         }
       ]
