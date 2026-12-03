@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T02:20:04+09:00",
+  "generatedAt": "2026-12-04T06:25:49+09:00",
   "windowDays": 3,
   "items": [
     {
@@ -9,6 +9,13 @@
         "427"
       ],
       "articles": [
+        {
+          "date": "2026-12-01",
+          "title": "[2026-12-01] KB국민은행 인니, 내년 대출 16% 성장 목표…공급망 금융 확대 - 더구루",
+          "publisher": "더구루",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SeXY2UVZ5U1Y4V09FWWpwQ1I2MEZtYkIyY2x5Tk8xeDg4enVLTUJENDhwVDNqRlNZMDhScW15eUN3NzVPMXExSVp4Ni1FVkxsQlhHR3czcmVpbC1VbXc?oc=5",
+          "matchMode": "대주명+PF키워드"
+        },
         {
           "date": "2026-12-02",
           "title": "[2026-12-02] [영상] 당일대출 누구나 가능… KB국민은행, \"잠깐, 빚길 조심\" - 뉴스W",
@@ -22,13 +29,6 @@
           "publisher": "더게이트",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IQ1c2UE1ldDRJeEp3d0l0WkRlalhnMG52eGQzZXRza1NhUmtSWUpFYlEwelhOSXM3NjRVUGFKVjRRVjJuUXpCc01pWUNCbkZmY3ZzRTR2Y3c0aTk5OFRUSU1vWk0wOTV60gFsQVVfeXFMUDRhWnRFUWxWYmZNTWxiYWIxUDd5SnZwTkw4emtiZlhBN2tDdVBZWTUyZF9xWG4xZ0FZVU5EZGNIc05vNXZVZEJrU1d6dURjS0pHQnEyVm50QWwtWUJsdUk4WHBqd3c0MTJwYlpi?oc=5",
           "matchMode": "대주명+PF키워드"
-        },
-        {
-          "date": "2026-12-01",
-          "title": "[2026-12-01] KB국민은행 인니, 내년 대출 16% 성장 목표…공급망 금융 확대 - 더구루",
-          "publisher": "더구루",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SeXY2UVZ5U1Y4V09FWWpwQ1I2MEZtYkIyY2x5Tk8xeDg4enVLTUJENDhwVDNqRlNZMDhScW15eUN3NzVPMXExSVp4Ni1FVkxsQlhHR3czcmVpbC1VbXc?oc=5",
-          "matchMode": "대주명+PF키워드"
         }
       ]
     },
@@ -40,24 +40,24 @@
       ],
       "articles": [
         {
-          "date": "2026-12-02",
-          "title": "[2026-12-02] NH투자증권, 퇴직연금 우수사업자 3년 연속 선정…고용부 장관상 - 농민신문",
-          "publisher": "농민신문",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56TGh4WlFVNnZDNDFGREJ0ZDBweUxsVGM0TEI3SmdJSXhxS3pQRmdxRUJoWEh3MVdPb1FTQ1diTGZhcF9tR0RKTURYalFmWkJHZEx4RmdMU2VsZw?oc=5",
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 키움증권·NH투자증권·코스콤, 토큰증권 사업 맞손 - 비즈워치",
+          "publisher": "비즈워치",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92d1IyYWMtX3ZxRzlFdjdJZ1huTkVKUDZwTjd5YVZFbDdXdFNMcEZEczdFMllpTHFLTTJIWml2UVN1LWF1ZkNHQV9PSjlSWkt2eGFmRnJFQ294RWhhdXFhbWk3Wkl4TDhaVkE?oc=5",
           "matchMode": "대주명"
         },
         {
-          "date": "2026-12-02",
-          "title": "[2026-12-02] NH투자증권도 개인정보 5102명 유출... “확인된 금전·2차 피해 없어” - 보안뉴스",
-          "publisher": "보안뉴스",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4VWQwOHlOeEhrb2Fqb2RjZm5wMkV0N1l0cjNyLVpGOE9fZ2VDQ3o2dDlnV1JtUnhTZmtMNXF2alRzVlNnUHR3VFNtaUE5b2FLWW81cUIxcmo0cnBYS2RJSUZCaEN0dzdSTGJj?oc=5",
+          "date": "2026-12-04",
+          "title": "[2026-12-04] [단독] NH투자증권, 사흘 만에 또 해킹 정황?…한밤중 홈페이지 `먹통` - 매일신문",
+          "publisher": "매일신문",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FbGU0Z0RZSXRmZ2xpNXpMcXpjalBpMHdvcHVWUGg4X29VVURqQzh3c0hydUZ2S0JiQ0ZaNDBmODVsSlNVRXdIUWhyQ3F1M3REZGo0UWpzUWIwNkFuMWQ2YnVn?oc=5",
           "matchMode": "대주명"
         },
         {
-          "date": "2026-12-02",
-          "title": "[2026-12-02] NH투자증권, 퇴직연금 평가 3년 연속 우수사업자…증권업계 유일 - 뉴스톱",
-          "publisher": "뉴스톱",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95UVEzU2ZyTGYxbEktemFIZjRFTFR5N08td0RFUmUtbW5SYnQ1Q2hzamttYTgtNUhxMW9UaXVsNVV4SXEyOEVqdmR5R3J0VFlmTXhHTnVmdERHcExOOGc?oc=5",
+          "date": "2026-12-01",
+          "title": "[2026-12-01] NH투자증권, 외부 해킹 공격에 고객 60명·임직원 5042명 정보 유출 - Chosunbiz",
+          "publisher": "Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTElMTzdLWGQ0Skl6Qm9ULWJHeGJSZ3FsTXV5amZ2NFVnenA1MDZaOVRnMXRydkJSUDdEOUhKT3JLVXUtVmRteFlBNnJieFE4UU9OYTlSZk9DR2puTzlncXhyQTlGR1k3c1ltdnp0R25Pb3FkbVhWejlBSW9GVWl1SWtoWGU2TTBS0gGcAUFVX3lxTFAtN280clV4T0tZTEgtbTdCVnM2Y1dua1E3MWRBUjJzYXhsWEpjVlRDbk4zWlBSUGcwbWZEX2JESUtRa2VKMHRrX3ZvcnZPQmxEbGx6dERJMVBtUmZlZWZCWG9uWHFra0pxdEdHRVhMRlZ2ZFpIYmNQbVoxemFvNmxEendwMlJnZWlBNHdBNXNqSEJiZ3VBR2dIUjFSSw?oc=5",
           "matchMode": "대주명"
         }
       ]
@@ -100,24 +100,24 @@
       ],
       "articles": [
         {
-          "date": "2026-11-30",
-          "title": "[2026-11-30] [PF 2막 ⑪·完] “부동산금융 자기자본의 1.1배”…진승욱號 대신증권, 4Q 충당금 800억 더 쌓나 - 디지털데일리",
-          "publisher": "디지털데일리",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yWnZMZGYyUWoxOUZVdnZ0RU56Z1pvYlZPZEtIUXlKbTM2dDB6REtCb3dxVDhEUHM5RjBOSXpiMkRlbkhQOHU0a1FIUHp4YnM2enBSdlM4Q2xsUlQwd3V3T1VjSGg?oc=5",
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 2년 만에 134억 적자낸 대신증권…권택현이 PF총괄로 - 딜사이트",
+          "publisher": "딜사이트",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBcUJrekt4RVNrVEI3QWpPYWQ0VHg1RmpuRldrWkdOdlJROGRyenFJbERSekxid3d3OE1UZVgxLWZTc0NJbEN6azFPSWJKcW8?oc=5",
           "matchMode": "대주명+PF키워드"
         },
         {
-          "date": "2026-11-30",
-          "title": "[2026-11-30] 양홍석 등, 대신증권 지분 18.32%로 확대·담보대출로 장내매수 - 데이터투자",
-          "publisher": "데이터투자",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51ZW1HMUs2T1N0MjZIR0thVkJVbmxTRFp5VGdaM2hoWGl5S3hhMGtVV251cnhMVXNZdnhfSjA4WUI1Z3NIcldvdmtRRGNWWE9ybHFXaWpXUkZJeU9BX01GcXU3bGI0Yi0yYllDVS05V1RMcUU?oc=5",
-          "matchMode": "대주명+PF키워드"
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 대신증권, 석 달 새 매입확약 6800억 줄였다…잠재적 자금 부담 축소 - 팝콘뉴스",
+          "publisher": "팝콘뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiLUMwZ3RCeTBJLTJNSnFmR0pBaEdaQlI4X25ZM0toRkJTTktxZWxTY2haUFdxalBpNUoyd01yRmJCVDhwaVhTbGw3aDBiX1RKWDljRXpmWE9lU1VxcnB0c2dHZU5EYk4wckZyVy1R0gFyQVVfeXFMTzNGWWE3MUw0SFNoUkhvdzUzZTktUGoxS3ZDTnNJUDhPTnBGM25zMVBOUGk5WWRKUVNBS1dxYllvdWpHYTI0WmQ4SHFzQ1cxSElKY0hGU2xWTGZYLWVaZVZVMlJmTjRRdWxFRm9vTUVUY2Nn?oc=5",
+          "matchMode": "대주명"
         },
         {
           "date": "2026-12-02",
-          "title": "[2026-12-02] 대신증권, 종투사 2년 기업금융 성과…초대형 IB 도약 채비 - 블로터",
-          "publisher": "블로터",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhck1kcWdaSFR1LUlxMTFnSjJtQi1Lc3RJbkJmc0ZwU2lWZUw1QjhLcEg5cVZMMEdJazdoS016OEh2clRqdUlZOHdvMmVaM1NRRkhScTBWeUhmc21Jalh5Z0x3d1Z1QXA0NExPddIBbEFVX3lxTFBhck1kcWdaSFR1LUlxMTFnSjJtQi1Lc3RJbkJmc0ZwU2lWZUw1QjhLcEg5cVZMMEdJazdoS016OEh2clRqdUlZOHdvMmVaM1NRRkhScTBWeUhmc21Jalh5Z0x3d1Z1QXA0NExPdQ?oc=5",
+          "title": "[2026-12-02] 대신증권, 종투사 2년 기업금융 성과…초대형 IB 도약 채비 - Daum",
+          "publisher": "Daum",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5JYkYweGR2ZVJuZi1aZXJCd2lNR2xNc3NNeUpaS3c1RVBqSU90Vk52TVFKd3RXZGs3cGp5Mkp6cUo2aFprd3c?oc=5",
           "matchMode": "대주명"
         }
       ]
@@ -130,24 +130,24 @@
       ],
       "articles": [
         {
+          "date": "2026-12-04",
+          "title": "[2026-12-04] 메리츠화재, 2·3종 수술비 한도 ‘추가 상향’… 체증형 최대 2배·순환계 치료비 연 1억3000만원(영상+) - 보험저널",
+          "publisher": "보험저널",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HRG53T191VmNwenZuVzJjZUZEZ1dVdlhuSGgxWG41LXZYX1hYMlVUU1dRenRQVFNmbEFNbUZVNDhIY2xiSjFtaHIxOWdmVWE1aTVKVW9sZy15a0M2NHRPa3B5UHNiNmpoczRQSnB2QQ?oc=5",
+          "matchMode": "대주명"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 영업전략 바꾼 메리츠화재, 현대해상 턱밑 추격… 3위 싸움 치열 - IT조선",
+          "publisher": "IT조선",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UVkFuNFI3OGdURTZUbXFmMjdoSllSdHE2c3hrMURGXzBxWkZvc0VxdkRGRVZNMG1oV2Vza285Qko3X1RZaHJsYUFCS1lwbWZpRk9lSkhJQk9ZTDh3QTlITmJNUUNaSnFsajZhUmk1Y0pXc2x30gF0QVVfeXFMTlRWQW40Ujc4Z1RFNlRtcWYyN2hKWVJ0cTZzeGsxREZfMHFaRm9zRXF2REZFVk0wbWhXZXNrbzlCSjdfVFlocmxhQUJLWXBtZmlGT2VKSElCT1lMOHdBOUhOYk1RQ1pKcWxqNmFSaTVjSldzbHc?oc=5",
+          "matchMode": "대주명"
+        },
+        {
           "date": "2026-12-02",
           "title": "[2026-12-02] [K금융 리더] 메리츠화재 김중현號 보험 본업 1조 수익, 장기보험·AI 혁신 더한다 - 글로벌이코노믹",
           "publisher": "글로벌이코노믹",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLTFPYnZxTHowWlI0LVF5VjUxTjdhR2lMRVBUc2JlMzJSZmhvSW1SSHJmVkZxUVpvcGVSSlh0aXNmcHNmY05aekZJMjNxa3hpbXdmX0g4REpDeHNUYjhnWnBleHQ3bmJDWDk1cjRTcnk0bGlCVkV4OGdkSG5MRnhWLVhORjQ?oc=5",
-          "matchMode": "대주명"
-        },
-        {
-          "date": "2026-12-01",
-          "title": "[2026-12-01] 부산진구자원봉사센터, 메리츠화재 TM사업 서면본부 후원으로 사랑의 연탄 나눔 - 국제신문",
-          "publisher": "국제신문",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcDlZRzJEaUNnQlROYjNrcExsbkJ6WnptRmQ5TWxfMmE5TzhicFZ2b2k2UW5Rdmo3NTdSdkxGYmYyOUNXMEYxTUlJbnJuejdST0tXTmdKZk55azNkX0F1RUhOUS1NUjBucUlVNEdoZk5iWnl0aXZBdTBRbFRGMFNKUVc4Qjd5Qk81QnRLMjF3?oc=5",
-          "matchMode": "대주명"
-        },
-        {
-          "date": "2026-12-01",
-          "title": "[2026-12-01] 메리츠화재, 2·3종 수술비 한도 ‘추가 상향’… 체증형 최대 2배·순환계 치료비 연 1억3000만원 - 보험저널",
-          "publisher": "보험저널",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HRG53T191VmNwenZuVzJjZUZEZ1dVdlhuSGgxWG41LXZYX1hYMlVUU1dRenRQVFNmbEFNbUZVNDhIY2xiSjFtaHIxOWdmVWE1aTVKVW9sZy15a0M2NHRPa3B5UHNiNmpoczRQSnB2QQ?oc=5",
           "matchMode": "대주명"
         }
       ]
@@ -160,24 +160,24 @@
       ],
       "articles": [
         {
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 아이엠캐피탈, PF 부실 털어냈더니…가계대출 '경고등' - IB토마토",
+          "publisher": "IB토마토",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lZjVCc0daZDdzNUluNWEtSlloUDBKUm5mSEVHYjIzNzhNQ3VVcDVVZDRLSFlRU1NDQ21OMno4WU41UGNGZ280QlgxZjMzZEpycnpuYnVGdnQ0aVVWVmFrbmNmemxYNGpXOGc?oc=5",
+          "matchMode": "업권/시장"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 현대캐피탈·현대커머셜, 올해 PF 9000억 늘려…업권 순증액 두 배 육박 - 소셜밸류",
+          "publisher": "소셜밸류",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3ZnFWTlVwNFJ5bWdyTjl6NlZXUFc0T1VoSjh5TW5PczNtajMycDFqWGlmSmRfdmszR0prS1pjNHItU1BMR19jbDdoa2lLQVRkankxb3A1ZHdFd0ROaUY1c05mVzdseEttdGJyRNIBbEFVX3lxTFB3ZnFWTlVwNFJ5bWdyTjl6NlZXUFc0T1VoSjh5TW5PczNtajMycDFqWGlmSmRfdmszR0prS1pjNHItU1BMR19jbDdoa2lLQVRkankxb3A1ZHdFd0ROaUY1c05mVzdseEttdGJyRA?oc=5",
+          "matchMode": "업권/시장"
+        },
+        {
           "date": "2026-12-01",
           "title": "[2026-12-01] [진단_저축은행 ⑩NH저축은행] 부동산금융 부실에 자본건전성 압박... 흑자 전환에도 수익성 회복 지연 - 뉴스워커",
           "publisher": "뉴스워커",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JcGhDVFVwanloUDMtZXF4YVJKYUwzNjNZWk14d0dvcG9IU2YzUnU4M0VvcF9ycVBXR19aYUJLREFYZFUyTVpYOUpsNEFQOXNkNFY4TUpBNmQ2alJpa2FaQ2NjRGtheXFQV1c3SFNxMTTSAXRBVV95cUxOZEdtVmYtNlNGWk9qZW0xX0hjcGFHRllwTURFcFFHNWxKYUFrZG5ZSzhxU2s3dXpzRk9xQU5vMHEwdE50ZnlPckJxSWlibVRIWEdlbEVwZm9HMFVkNWtWTnRBY0w3eFBRSElkdFZpRldZZzRVSg?oc=5",
-          "matchMode": "업권/시장"
-        },
-        {
-          "date": "2026-12-02",
-          "title": "[2026-12-02] 새 수장 맞은 SK증권 자회사 MS저축은행…건전성·수익성 부진 개선 과제 - 소셜밸류",
-          "publisher": "소셜밸류",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mc3VLRnJXNEpvcmI3SFg1R3dUNjJxZy1zY1N6OEFkTFdkazZuMWtfSHJKd2J1eE9xc3ZNazM1WjhQSkNIdzFqaDEzV21aaUNMX3pMTDZ4aWhVUWxiZDR0SFMtY9IBbEFVX3lxTE5rUzhjdldYcEtlUm1wWEZBQ0NFdmpCZHIwTnRWWHFKOVkzZkFrSWY5VC1tWEx2dmFKendRUXpjUUFwV2Z3bE4xcDR1WkQ2QzRmYThQdm1wMW1hX2U0ZXdzUlhuYUZ0ODVkMTZtdw?oc=5",
-          "matchMode": "업권/시장"
-        },
-        {
-          "date": "2026-12-01",
-          "title": "[2026-12-01] 교보SBI저축은행, 건전성 지표 악화…OK저축은행과 자산격차 축소 - 뉴스투데이",
-          "publisher": "뉴스투데이",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jSkF0WDRmcWhUNXB0UnZNRE5JTF9IaEZEdWVETFpVMTB4WDNXVk5rcktBWmdQQzB1T2Z1RkJveVlGUE1kMnNHUU84Vy1qWU81TmlqZ3k5aGNDRUMwc3c?oc=5",
           "matchMode": "업권/시장"
         }
       ]
@@ -191,6 +191,13 @@
       "articles": [
         {
           "date": "2026-12-02",
+          "title": "[2026-12-02] 소노인터내셔널, 강원 영동권 문화·관광시설 연계 상품 출시 - 연합뉴스",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tV1R4RF9GOXhPYnFOekVkNDM3VzE2VEZIMmpnTTdWT0tGNTh4cDhDWF9Fd3ZpYnc4ODRiS21KNWdfX3RVSnFRMXF3YWd2SzM0eTRsSE1KU1Q2b3ZnemU2TNIBYEFVX3lxTE4tV1R4RF9GOXhPYnFOekVkNDM3VzE2VEZIMmpnTTdWT0tGNTh4cDhDWF9Fd3ZpYnc4ODRiS21KNWdfX3RVSnFRMXF3YWd2SzM0eTRsSE1KU1Q2b3ZnemU2TA?oc=5",
+          "matchMode": "대주명"
+        },
+        {
+          "date": "2026-12-02",
           "title": "[2026-12-02] \"객실 넘어 지역 관광까지\"…소노인터내셔널, 강원 리조트 연계 상품 출시 - 한국경제",
           "publisher": "한국경제",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFRlZsUFFoUDJIVU9KTnlEb0o1TDVyZnhRdmhrU0ZBb1d1THBaT2xNZ1ZheVhkMDNsVWpfU2NnM2RjRUI5TGR1TVBCQ1hKbFJNVWJ2SE1CX3dodw?oc=5",
@@ -201,13 +208,6 @@
           "title": "[2026-12-02] [IB토마토]소노인터내셔널, IPO 앞두고 항공사에 2156억…수혈 언제까지 - 뉴스토마토",
           "publisher": "뉴스토마토",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nNGJja2NUSnRmZWdZM0JaVl9sMEFOUmNHQ0tLSllEZ0QxeWp6NjhUdVNjZHQ5VC1WaTN5RE1nTXpnSkJOcUxveTB0c2p0dGVDS0NCZXNNN0J4dENpZkpscQ?oc=5",
-          "matchMode": "대주명"
-        },
-        {
-          "date": "2026-12-02",
-          "title": "[2026-12-02] 소노인터내셔널, 강원 영동권 문화·관광시설 연계 상품 출시 - 연합뉴스",
-          "publisher": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tV1R4RF9GOXhPYnFOekVkNDM3VzE2VEZIMmpnTTdWT0tGNTh4cDhDWF9Fd3ZpYnc4ODRiS21KNWdfX3RVSnFRMXF3YWd2SzM0eTRsSE1KU1Q2b3ZnemU2TNIBYEFVX3lxTE4tV1R4RF9GOXhPYnFOekVkNDM3VzE2VEZIMmpnTTdWT0tGNTh4cDhDWF9Fd3ZpYnc4ODRiS21KNWdfX3RVSnFRMXF3YWd2SzM0eTRsSE1KU1Q2b3ZnemU2TA?oc=5",
           "matchMode": "대주명"
         }
       ]
@@ -220,24 +220,24 @@
       ],
       "articles": [
         {
-          "date": "2026-12-02",
-          "title": "[2026-12-02] \"연 8% 노린다\"…삼성SRA, 국내 부동산 구조화대출 펀드 '최초' 조성 - 마켓인",
-          "publisher": "마켓인",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NR0lZcnBfaVV2TVppc0lhU1ZyRHJnNkZTbUVHOGR3dnR1MDNHb2stOGtmVDlNUFBObHZzdDc4eHZvY1FNZExOWFVjaWRadjVhLXc2TE9IUVhZN1FHTVBoNXBzRWhQQ1pUTDFCd29xVWR5QQ?oc=5",
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 신한은행, 옛 힐튼호텔 개발 3조7천억원 PF 주선 - PRESS9",
+          "publisher": "PRESS9",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJczJfVmNzWGJkbWRDcktzVllHXy1XTHFiNWVFUU9MZEJXVUp5SHE5aEZ6eFIxTm5qNXFGTE5RUXVUZEZITktYM2dmWHJGc2ZScjNDcDV0d25PbHdsUjlLbmIyMlZFUQ?oc=5",
           "matchMode": "업권/시장"
         },
         {
-          "date": "2026-12-02",
-          "title": "[2026-12-02] 우리투자증권, 여의도 업무시설 개발 8210억원 PF 단독 주선 - 디지털데일리",
-          "publisher": "디지털데일리",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54ZWVZNVNmZkFEYUpWZ0JOdXA5T2VEYzFDT09DQlZtWk95NXZUY3ZSOUprVTJQZldzTHZwYmxxTklWeHducjA2SDFranNxMUt0MUpGdmIzcjE4aTh6bEtSMzlMdTk?oc=5",
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 아이엠캐피탈, PF 부실 털어냈더니…가계대출 '경고등' - IB토마토",
+          "publisher": "IB토마토",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lZjVCc0daZDdzNUluNWEtSlloUDBKUm5mSEVHYjIzNzhNQ3VVcDVVZDRLSFlRU1NDQ21OMno4WU41UGNGZ280QlgxZjMzZEpycnpuYnVGdnQ0aVVWVmFrbmNmemxYNGpXOGc?oc=5",
           "matchMode": "업권/시장"
         },
         {
-          "date": "2026-12-02",
-          "title": "[2026-12-02] [1000억과 '주선자' 中] 한양증권 PF 확장 이끈 민은기…재림교회 투자금 거래 논란 - 더트래커",
-          "publisher": "더트래커",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TQVZYdXpmQ2ktalk0dDBGbnpTSzBMdmd6bUh1SXNGSTFYVHNyMXc3a0hzY3hzYmF5WTBXTHlzTExfTlBLUHZfREhIemUtc2ZNdzVib1Y4YU0?oc=5",
+          "date": "2026-12-03",
+          "title": "[2026-12-03] '부동산 PF 부당 연대보증 피해구제 및 제도개선' 정책토론회 - Daily NTN",
+          "publisher": "Daily NTN",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmZ0YyejRmNnkzSE5wQkg1bEl6OUd2X2ZwUEpiN1pCTUdVNmxJZ2pDX0t1M25tSl9nbmpLdFVacXpfbWd3SzVTQzB0MzFiSHRFeXBWTklyOVlpdVc3em44bXJqUGtwbS1Ed0E?oc=5",
           "matchMode": "업권/시장"
         }
       ]
@@ -250,24 +250,24 @@
       ],
       "articles": [
         {
-          "date": "2026-12-02",
-          "title": "[2026-12-02] 신한금융, 한파 앞두고 연탄 5만장 지원 - 한국경제",
-          "publisher": "한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nQXdQUDJKMmZSNm9LVEpZZmZ3OGNieVNicUtMZ1Q1d1o2U1h4cGFjUTNfUnNOdDh1a3BCSXhRdlRvRWZmX1E1MWFucE9ua2dpSklTRUhoekgyUQ?oc=5",
-          "matchMode": "대주명"
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 신한금융, 옛 힐튼호텔 개발에 7300억 베팅··· 대형 PF 시장 선점 나섰다 - 그린포스트코리아",
+          "publisher": "그린포스트코리아",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwSHk3VUlXX3ZQdkk4N21NQWl6cC1tekwzdFN0bkd5RmVpeWpSZGtjTXFmMDlMdzJEUTc5SzlHMjhuX0FWMjd6U1o0LXRCdGFnSmNPNHk1WERFX2R2ZktuMDBSdXAzTkJVYVZuNzhpSlpDTlVSNktWZk1n0gF6QVVfeXFMUDBIeTdVSVdfdlB2STg3bU1BaXpwLW16TDN0U3RuR3lGZWl5alJka2NNcWYwOUx3MkRRNzlLOUcyOG5fQVYyN3pTWjQtdEJ0YWdKY080eTVYREVfZHZmS24wMFJ1cDNOQlVhVm43OGlKWkNOVVI2S1ZmTWc?oc=5",
+          "matchMode": "대주명+PF키워드"
         },
         {
-          "date": "2026-12-02",
-          "title": "[2026-12-02] 신한금융, 에너지 취약층 겨울나기에 2억 지원 - 파이낸셜뉴스",
-          "publisher": "파이낸셜뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qMHhzVTZiT09mODg5U09PRnpVVC12QmQ3SHZUSC1qSEplRVMwRklaMzJOOWxvbEJUaXhiQzN4R1hTREJEdnhocE5udjNMTHAtMFllMldKZXYwQQ?oc=5",
-          "matchMode": "대주명"
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 신한은행, 옛 힐튼호텔 부지 개발사업 3.7조원 PF 주선…신한금융 7300억원 대출 - 더퍼블릭",
+          "publisher": "더퍼블릭",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iOTB3RFVqN0dGOWtzMjNHdzZsd28wUjhrM0dZNGkwUmlHaHZBa3RIazVwNURHalJMLVd6SVUzV0MzcXNKQ1dWS01DVkdScGVYclBWZGx0QjE1S1dhd0QwampkR29ZbE5MNG5r0gFvQVVfeXFMTkhWYTl5d0liYmVUVGExSDNYTmtJQjlrQXNpVkRpenpLbTNEUjI5WEZxV1ZKQ1NDc2xkUkJaYlVZTGNVTzBDTE9ZeXJhZ0VmVWVtclZDcHBMUTJwY09tVnF2bHJ5a05ENmdEa1JicWQ4?oc=5",
+          "matchMode": "대주명+PF키워드"
         },
         {
-          "date": "2026-12-02",
-          "title": "[2026-12-02] 신한금융, 취약계층에 연탄 5만 장·방한용품 750가구 지원 - 뉴스핌",
-          "publisher": "뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZWmY2dHNkWGF4V2lCQzV5UTBMZmNIMUM4SnBPbmxTbDVHMVBtdFdRaWJkaVpHcG8tcERwTkY1WF9rLXRLWW85R2RsN1A0Z092SlJzS21XMFJOenVa?oc=5",
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 신한금융, 정상혁 은행장 신한투자증권 각자대표로…비은행 경쟁력 강화 - 인사이트코리아",
+          "publisher": "인사이트코리아",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10Yzd1SjNGZ3FnTEVUU2ZpM2NpQVk0eU1wLTZDcDl3N1pPV3NDb1dNTW5RcnloZFRRZkg5aUZyeXg3MTNqZ2w2cWZpMkVwQjJmZlBSVTc4TGpQa2pKX29Ob0h5TFJxa3UyaGFWMDB6OU9kODJJcU840gF3QVVfeXFMTXRjN3VKM0ZncWdMRVRTZmkzY2lBWTR5TXAtNkNwOXc3Wk9Xc0NvV01NblFyeWhkVFFmSDlpRnJ5eDcxM2pnbDZxZmkyRXBCMmZmUFJVNzhMalBrakpfb05vSHlMUnFrdTJoYVYwMHo5T2Q4MklxTzg?oc=5",
           "matchMode": "대주명"
         }
       ]
@@ -280,24 +280,24 @@
       ],
       "articles": [
         {
-          "date": "2026-11-30",
-          "title": "[2026-11-30] [게시판] 신한은행, 의료기기 구매 특화 기업대출 상품 출시 - 연합뉴스",
-          "publisher": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jWmJFdzRmQmlQNlZray1tb1BpLW1VWW1ES1k2cW5hd2Qwa3VlUXZXcEF5Vm5xU1BaQjV4MnRnMmE1d1NyckxRUTExYlBXMFZXOGxhN2k1SkJuSFnSAWBBVV95cUxQR090Ym56cFVCblNYakoxLW4wRUVxeUtzYmxuanJHLWRHWlRyVjFEdVl2enZHUzdYMUNGY1Y2dUVpVFI2cEVCWFRZckt4bHBDX090WDIxZS1QcDZTa25ZQXQ?oc=5",
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 신한은행, 옛 힐튼호텔 개발 3조7천억원 PF 주선 - PRESS9",
+          "publisher": "PRESS9",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJczJfVmNzWGJkbWRDcktzVllHXy1XTHFiNWVFUU9MZEJXVUp5SHE5aEZ6eFIxTm5qNXFGTE5RUXVUZEZITktYM2dmWHJGc2ZScjNDcDV0d25PbHdsUjlLbmIyMlZFUQ?oc=5",
           "matchMode": "대주명+PF키워드"
         },
         {
-          "date": "2026-11-30",
-          "title": "[2026-11-30] 신한은행, 의료기기 구매 전용 대출 출시…매출 입금 시 30% 자동 상환 - 뉴스핌",
-          "publisher": "뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBU1JUZ0VqRlhfVVJ0WkR6ZmdBdHh1dk5FQmhiUVlWcVNmZUNiSXhIUksyalN0SVVBY0Vya0RTcmhVVkk3Z2ctUWlkSGZJS3pkQVBrc1FFSm9nVDRP?oc=5",
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 신한은행, 옛 밀레니엄 힐튼 개발 PF 3.7조 주선 - 뉴스포스트",
+          "publisher": "뉴스포스트",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YV3BFejY3bTF1UFhHYUV0dEpJM3JJZ0V2aEdvR1dVTlk4c3NtOEhDSU95ZmNaNXF4Z3NWcDBLZndTWnFnOTBnSkl4QzNTS201MGtPdTF3MFlFZzczT3NsRTg0STZKRC1wdFE?oc=5",
           "matchMode": "대주명+PF키워드"
         },
         {
-          "date": "2026-11-30",
-          "title": "[2026-11-30] 신한은행, 병·의원 의료기기 구매자금대출 시중은행 첫 출시 - 진일보 | 전남일보",
-          "publisher": "진일보 | 전남일보",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHZXdPajFCSlFpZVdhYWtOOW5DSVBfNUR4dlFSVnROR1JrRm5TOTdHTVRWaHJ0REpIajBUUjFKdjRNXzZETG5lZXFvQnVqbkNhMVdhbm9UMndiWlJwX3otc01UcDBFemVYQ0NibmVlTQ?oc=5",
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 신한은행, 옛 힐튼호텔 부지에 3.7조 PF 금융주선 - Korea IT Times",
+          "publisher": "Korea IT Times",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ucVdOcFZaLTVEYmcySXB4NHdvSkc0WFBvSEFDbGhrTVhTUkYtQ2ZIcWRMSjNGcE1fNTd5ZkxNdHRWUXZfN3hKa0hUOHhtRjRURkNXVXp2V0IyaXVwT094RVp3NW41ci1RVmpJbTRmclE?oc=5",
           "matchMode": "대주명+PF키워드"
         }
       ]
@@ -310,24 +310,24 @@
       ],
       "articles": [
         {
-          "date": "2026-12-01",
-          "title": "[2026-12-01] [진단_캐피탈업계 ⑩신한캐피탈] 부실자산 정리로 순이익 확대... 기초 수익성과 위험관리 역량 주목 - 뉴스워커",
-          "publisher": "뉴스워커",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12YVZLZGdTUHc4TkNuNnMyRDhHTC1LN2pETkw5MnRyS29GUVZUWkZ1aVlSb0hwRjQ1STJ3WUlKdHhsVHdsQUJJWVFpSVV3Qk5WZU1Bb3VYakdXc1hFMF9WbnQ4ZllGMHJTM1gwUTdheTnSAXRBVV95cUxNQ25NTFVEVU54dUxkWk5kMkstaExSbVZNOWlYYjQ3aEJjdkhTVEhiSEM1ZUVmeGJha2dGeEp6VXRMMEhXaFR5Tlg3a2dFcGYyRzhzS2JnQjB0RHMwSHZzd0hsV1laUE9UNkR0SGJLSkFYWUtyTg?oc=5",
-          "matchMode": "대주명"
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 신한금융, 옛 힐튼호텔 개발에 7300억 베팅··· 대형 PF 시장 선점 나섰다 - 그린포스트코리아",
+          "publisher": "그린포스트코리아",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwSHk3VUlXX3ZQdkk4N21NQWl6cC1tekwzdFN0bkd5RmVpeWpSZGtjTXFmMDlMdzJEUTc5SzlHMjhuX0FWMjd6U1o0LXRCdGFnSmNPNHk1WERFX2R2ZktuMDBSdXAzTkJVYVZuNzhpSlpDTlVSNktWZk1n0gF6QVVfeXFMUDBIeTdVSVdfdlB2STg3bU1BaXpwLW16TDN0U3RuR3lGZWl5alJka2NNcWYwOUx3MkRRNzlLOUcyOG5fQVYyN3pTWjQtdEJ0YWdKY080eTVYREVfZHZmS24wMFJ1cDNOQlVhVm43OGlKWkNOVVI2S1ZmTWc?oc=5",
+          "matchMode": "대주명+PF키워드"
         },
         {
-          "date": "2026-12-02",
-          "title": "[2026-12-02] 신한금융, 한파 앞두고 연탄 5만장 지원 - 한국경제",
-          "publisher": "한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nQXdQUDJKMmZSNm9LVEpZZmZ3OGNieVNicUtMZ1Q1d1o2U1h4cGFjUTNfUnNOdDh1a3BCSXhRdlRvRWZmX1E1MWFucE9ua2dpSklTRUhoekgyUQ?oc=5",
-          "matchMode": "대주명"
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 신한은행, 옛 힐튼호텔 부지 개발사업 3.7조원 PF 주선…신한금융 7300억원 대출 - 더퍼블릭",
+          "publisher": "더퍼블릭",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iOTB3RFVqN0dGOWtzMjNHdzZsd28wUjhrM0dZNGkwUmlHaHZBa3RIazVwNURHalJMLVd6SVUzV0MzcXNKQ1dWS01DVkdScGVYclBWZGx0QjE1S1dhd0QwampkR29ZbE5MNG5r0gFvQVVfeXFMTkhWYTl5d0liYmVUVGExSDNYTmtJQjlrQXNpVkRpenpLbTNEUjI5WEZxV1ZKQ1NDc2xkUkJaYlVZTGNVTzBDTE9ZeXJhZ0VmVWVtclZDcHBMUTJwY09tVnF2bHJ5a05ENmdEa1JicWQ4?oc=5",
+          "matchMode": "대주명+PF키워드"
         },
         {
-          "date": "2026-12-02",
-          "title": "[2026-12-02] 신한금융, 에너지 취약층 겨울나기에 2억 지원 - 파이낸셜뉴스",
-          "publisher": "파이낸셜뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qMHhzVTZiT09mODg5U09PRnpVVC12QmQ3SHZUSC1qSEplRVMwRklaMzJOOWxvbEJUaXhiQzN4R1hTREJEdnhocE5udjNMTHAtMFllMldKZXYwQQ?oc=5",
+          "date": "2026-12-03",
+          "title": "[2026-12-03] [프로필] '투자금융 전문가' 정근수 신한캐피탈 대표 후보자 - 서울파이낸스",
+          "publisher": "서울파이낸스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94OWM3VDBCb0FDYnpXOFcyZGdhU3U3NEF1cGhsRTQ0VkNJblc4TzVSeXotMHhPbzhIWmpmSGZMQUdPeVZsbk15RURDdDVfcXRsZ3ZNdFlxREZtOEpnZzBwRHdJZVZUUElNM3c?oc=5",
           "matchMode": "대주명"
         }
       ]
@@ -348,17 +348,17 @@
           "matchMode": "대주명+PF키워드"
         },
         {
-          "date": "2026-12-02",
-          "title": "[2026-12-02] 신한투자증권 7일부터 미국 주식 24시간 거래 서비스, 실시간 시세 무료 제공 - 비즈니스포스트",
-          "publisher": "비즈니스포스트",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EbjV5aEFCMWJIZmJFMjM2Z1FZRlRtUnVkckExMzJkRE1Vcll0Rm1BekRnX3Z3YzVZdHVCd3VoekdJamEwM0JjU1BPR1lLUmNVTmZYOTlFQUtCRUVhazR1cEtfX1JRMENjZ1V2ME1BVFk0UjA?oc=5",
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 정상혁 신한은행장, 신한투자증권 미래사업총괄대표로 - 연합뉴스TV",
+          "publisher": "연합뉴스TV",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3Yi00RHdPQWF6dmpEeF9aVXVqVWg0bmhzS0dHR25EVFAzdDI2OEM2NDN2UzhoTUhSdkVWRVZrdjFEVkdSUDVpMHZzYnlYWTV5UUJFbWdpQ3ltR3pWRzZMSllSbnMxaVE?oc=5",
           "matchMode": "대주명"
         },
         {
-          "date": "2026-12-02",
-          "title": "[2026-12-02] 신한투자증권 “IRP 입금액 32%, 12월에 몰려…납입 전 공제 한도 확인” - 매일경제 마켓",
-          "publisher": "매일경제 마켓",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZeldLQ2FCTFFGVmlWcTZ6WTdWZ0hQdE1RMS1McUxlWjF4MnloZlF4b1hxVWVVbnhoV2ZXT2xkZFBsX0lCOGkteUdiYVNnRHRpX0E?oc=5",
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 현직 은행장 첫 증권사 CEO 직행…정상혁, 신한투자증권 이끈다 - 비즈워치",
+          "publisher": "비즈워치",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tRHhjM1ZfbW1TaW9VT2N6bHB6aFE3S2N5SlFVbG1lN3J5V0N5WXVOTEh6Q1ZGU2I3YjNoMGNWa2JwVGJUZlhrNjV4Z0JMdXRFXzhaeERibVdmVnpoVzhFelhvYVVFZjlfQnc?oc=5",
           "matchMode": "대주명"
         }
       ]
@@ -371,24 +371,24 @@
       ],
       "articles": [
         {
-          "date": "2026-12-02",
-          "title": "[2026-12-02] \"연 8% 노린다\"…삼성SRA, 국내 부동산 구조화대출 펀드 '최초' 조성 - 마켓인",
-          "publisher": "마켓인",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NR0lZcnBfaVV2TVppc0lhU1ZyRHJnNkZTbUVHOGR3dnR1MDNHb2stOGtmVDlNUFBObHZzdDc4eHZvY1FNZExOWFVjaWRadjVhLXc2TE9IUVhZN1FHTVBoNXBzRWhQQ1pUTDFCd29xVWR5QQ?oc=5",
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 신한은행, 옛 힐튼호텔 개발 3조7천억원 PF 주선 - PRESS9",
+          "publisher": "PRESS9",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJczJfVmNzWGJkbWRDcktzVllHXy1XTHFiNWVFUU9MZEJXVUp5SHE5aEZ6eFIxTm5qNXFGTE5RUXVUZEZITktYM2dmWHJGc2ZScjNDcDV0d25PbHdsUjlLbmIyMlZFUQ?oc=5",
           "matchMode": "업권/시장"
         },
         {
-          "date": "2026-12-02",
-          "title": "[2026-12-02] 우리투자증권, 여의도 업무시설 개발 8210억원 PF 단독 주선 - 디지털데일리",
-          "publisher": "디지털데일리",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54ZWVZNVNmZkFEYUpWZ0JOdXA5T2VEYzFDT09DQlZtWk95NXZUY3ZSOUprVTJQZldzTHZwYmxxTklWeHducjA2SDFranNxMUt0MUpGdmIzcjE4aTh6bEtSMzlMdTk?oc=5",
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 아이엠캐피탈, PF 부실 털어냈더니…가계대출 '경고등' - IB토마토",
+          "publisher": "IB토마토",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lZjVCc0daZDdzNUluNWEtSlloUDBKUm5mSEVHYjIzNzhNQ3VVcDVVZDRLSFlRU1NDQ21OMno4WU41UGNGZ280QlgxZjMzZEpycnpuYnVGdnQ0aVVWVmFrbmNmemxYNGpXOGc?oc=5",
           "matchMode": "업권/시장"
         },
         {
-          "date": "2026-12-02",
-          "title": "[2026-12-02] [서울옥션 is]⑤ 오너 2세 얽힌 평창동 PF…자금 흐름 주목 - 블로터",
-          "publisher": "블로터",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3bWtjRkItSW9xSUIyRGdvaDVxVUhRcmVPWjdERUVvTEEzSENzNDRQSEtmWk9KdlcyYUlYZ0tTMzZMaVNMaG9hUk9rYUdpOHlQNTlkd3VxbHgwZ3dWcGV5cTctWVVVR2ZF0gFsQVVfeXFMT2lUcFYwOUM5XzhCMWV6MVBBNHZFdnc3UWNLZ0dXaDI5MWtFNHF4NWt5WEpVQ0FxUUFFNGRja2YzQTRsTHlLWk01ZUFlXzFORkdudXhDdWZFQjNnaGhubmlVeS03WVdwTWdKbGZO?oc=5",
+          "date": "2026-12-03",
+          "title": "[2026-12-03] '부동산 PF 부당 연대보증 피해구제 및 제도개선' 정책토론회 - Daily NTN",
+          "publisher": "Daily NTN",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmZ0YyejRmNnkzSE5wQkg1bEl6OUd2X2ZwUEpiN1pCTUdVNmxJZ2pDX0t1M25tSl9nbmpLdFVacXpfbWd3SzVTQzB0MzFiSHRFeXBWTklyOVlpdVc3em44bXJqUGtwbS1Ed0E?oc=5",
           "matchMode": "업권/시장"
         }
       ]
@@ -408,17 +408,17 @@
           "matchMode": "대주명"
         },
         {
-          "date": "2026-12-02",
-          "title": "[2026-12-02] \"연 8% 노린다\"…삼성SRA, 국내 부동산 구조화대출 펀드 '최초' 조성 - 마켓인",
-          "publisher": "마켓인",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NR0lZcnBfaVV2TVppc0lhU1ZyRHJnNkZTbUVHOGR3dnR1MDNHb2stOGtmVDlNUFBObHZzdDc4eHZvY1FNZExOWFVjaWRadjVhLXc2TE9IUVhZN1FHTVBoNXBzRWhQQ1pUTDFCd29xVWR5QQ?oc=5",
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 신한은행, 옛 힐튼호텔 개발 3조7천억원 PF 주선 - PRESS9",
+          "publisher": "PRESS9",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJczJfVmNzWGJkbWRDcktzVllHXy1XTHFiNWVFUU9MZEJXVUp5SHE5aEZ6eFIxTm5qNXFGTE5RUXVUZEZITktYM2dmWHJGc2ZScjNDcDV0d25PbHdsUjlLbmIyMlZFUQ?oc=5",
           "matchMode": "업권/시장"
         },
         {
-          "date": "2026-12-02",
-          "title": "[2026-12-02] 우리투자증권, 여의도 업무시설 개발 8210억원 PF 단독 주선 - 디지털데일리",
-          "publisher": "디지털데일리",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54ZWVZNVNmZkFEYUpWZ0JOdXA5T2VEYzFDT09DQlZtWk95NXZUY3ZSOUprVTJQZldzTHZwYmxxTklWeHducjA2SDFranNxMUt0MUpGdmIzcjE4aTh6bEtSMzlMdTk?oc=5",
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 아이엠캐피탈, PF 부실 털어냈더니…가계대출 '경고등' - IB토마토",
+          "publisher": "IB토마토",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lZjVCc0daZDdzNUluNWEtSlloUDBKUm5mSEVHYjIzNzhNQ3VVcDVVZDRLSFlRU1NDQ21OMno4WU41UGNGZ280QlgxZjMzZEpycnpuYnVGdnQ0aVVWVmFrbmNmemxYNGpXOGc?oc=5",
           "matchMode": "업권/시장"
         }
       ]
@@ -431,24 +431,24 @@
       ],
       "articles": [
         {
-          "date": "2026-12-02",
-          "title": "[2026-12-02] \"연 8% 노린다\"…삼성SRA, 국내 부동산 구조화대출 펀드 '최초' 조성 - 마켓인",
-          "publisher": "마켓인",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NR0lZcnBfaVV2TVppc0lhU1ZyRHJnNkZTbUVHOGR3dnR1MDNHb2stOGtmVDlNUFBObHZzdDc4eHZvY1FNZExOWFVjaWRadjVhLXc2TE9IUVhZN1FHTVBoNXBzRWhQQ1pUTDFCd29xVWR5QQ?oc=5",
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 신한은행, 옛 힐튼호텔 개발 3조7천억원 PF 주선 - PRESS9",
+          "publisher": "PRESS9",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJczJfVmNzWGJkbWRDcktzVllHXy1XTHFiNWVFUU9MZEJXVUp5SHE5aEZ6eFIxTm5qNXFGTE5RUXVUZEZITktYM2dmWHJGc2ZScjNDcDV0d25PbHdsUjlLbmIyMlZFUQ?oc=5",
           "matchMode": "업권/시장"
         },
         {
-          "date": "2026-12-02",
-          "title": "[2026-12-02] 우리투자증권, 여의도 업무시설 개발 8210억원 PF 단독 주선 - 디지털데일리",
-          "publisher": "디지털데일리",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54ZWVZNVNmZkFEYUpWZ0JOdXA5T2VEYzFDT09DQlZtWk95NXZUY3ZSOUprVTJQZldzTHZwYmxxTklWeHducjA2SDFranNxMUt0MUpGdmIzcjE4aTh6bEtSMzlMdTk?oc=5",
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 아이엠캐피탈, PF 부실 털어냈더니…가계대출 '경고등' - IB토마토",
+          "publisher": "IB토마토",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lZjVCc0daZDdzNUluNWEtSlloUDBKUm5mSEVHYjIzNzhNQ3VVcDVVZDRLSFlRU1NDQ21OMno4WU41UGNGZ280QlgxZjMzZEpycnpuYnVGdnQ0aVVWVmFrbmNmemxYNGpXOGc?oc=5",
           "matchMode": "업권/시장"
         },
         {
-          "date": "2026-12-02",
-          "title": "[2026-12-02] [1000억과 '주선자' 中] 한양증권 PF 확장 이끈 민은기…재림교회 투자금 거래 논란 - 더트래커",
-          "publisher": "더트래커",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TQVZYdXpmQ2ktalk0dDBGbnpTSzBMdmd6bUh1SXNGSTFYVHNyMXc3a0hzY3hzYmF5WTBXTHlzTExfTlBLUHZfREhIemUtc2ZNdzVib1Y4YU0?oc=5",
+          "date": "2026-12-03",
+          "title": "[2026-12-03] '부동산 PF 부당 연대보증 피해구제 및 제도개선' 정책토론회 - Daily NTN",
+          "publisher": "Daily NTN",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmZ0YyejRmNnkzSE5wQkg1bEl6OUd2X2ZwUEpiN1pCTUdVNmxJZ2pDX0t1M25tSl9nbmpLdFVacXpfbWd3SzVTQzB0MzFiSHRFeXBWTklyOVlpdVc3em44bXJqUGtwbS1Ed0E?oc=5",
           "matchMode": "업권/시장"
         }
       ]
@@ -468,17 +468,17 @@
           "matchMode": "대주명"
         },
         {
-          "date": "2026-12-02",
-          "title": "[2026-12-02] 한화저축은행, '사람 살리는 금융' 릴레이 캠페인 동참 - 뉴스락",
-          "publisher": "뉴스락",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03cDV6elNvTVhGOEhya1l5YnhiUXQ4Z2Y5MkdxR0Fram8yYmNWWTItTUQ3YkEtcFNEazYyc1ZXbHlnbkZWOEFIbFpPaDZfOUtvVE1XbXAwenRGVVhqamg4NGg0anA0cFNvOGVVSA?oc=5",
+          "date": "2026-12-03",
+          "title": "[2026-12-03] 한화저축은행, ‘사람 살리는 금융’ 캠페인 동참…불법사금융 피해 예방 - 이코노미사이언스",
+          "publisher": "이코노미사이언스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92ZzVqOFpWV2F5SlM0OWdKZmJqWkRKa2V0XzRmQW9nM0M1bFpiLThxcFhMTzdXdk1xZDUwck1OT0M0MXhlOWNTSS1pcWdySWMxUWhnZXJPdms0NVJaODZCUUFiWXhiN0RURE04ZEpuZw?oc=5",
           "matchMode": "대주명"
         },
         {
           "date": "2026-12-02",
-          "title": "[2026-12-02] 한화저축은행, ‘사람 살리는 금융’ 캠페인 동참 - 핀포인트뉴스",
-          "publisher": "핀포인트뉴스",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42RzFPTTBJYVJxQ0pZNlBGVmluLVJaUXRoQ0M0Zlo2NTRHN3pZM1Fka1dOdnRxYUZCOHlGSzdISkF5SnVmVjJnT0JuMU9UQU5JcXBQMlhqdlphLVl4WWdKQXpzUnpLU1NJeXoyVjFjQnBLSWc?oc=5",
+          "title": "[2026-12-02] 한화저축은행, '사람 살리는 금융' 릴레이 캠페인 동참 - 뉴스락",
+          "publisher": "뉴스락",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03cDV6elNvTVhGOEhya1l5YnhiUXQ4Z2Y5MkdxR0Fram8yYmNWWTItTUQ3YkEtcFNEazYyc1ZXbHlnbkZWOEFIbFpPaDZfOUtvVE1XbXAwenRGVVhqamg4NGg0anA0cFNvOGVVSA?oc=5",
           "matchMode": "대주명"
         }
       ]
